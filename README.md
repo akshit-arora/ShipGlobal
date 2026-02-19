@@ -162,14 +162,14 @@ Visit **http://localhost:8000** and you're in business. 🎉
 ShipGlobal is being built in three distinct phases, prioritizing core translation stability before scaling out distribution and enterprise features.
 
 ### Phase 1: The Core Engine (Current)
-- [x] Database architecture for semantic versioning and localized relationships.
-- [x] Lingo.dev open-source orchestration setup.
-- [ ] Bring-Your-Own-LLM (BYO-LLM) integration via OpenAI/Anthropic.
-- [ ] Asynchronous translation processing using Laravel Queues.
-- [ ] REST API to serve English fallbacks and localized content.
+- [ ] Database architecture for semantic versioning and localized relationships.
+- [ ] Integration with the Lingo.dev Managed SDK for real-time and queued translations.
+- [ ] Implementation of the Lingo.dev Compiler to localize the internal ShipGlobal dashboard UI.
+- [ ] Secure API layer to serve English fallbacks and localized release data.
 
 ### Phase 2: Distribution & DX (Developer Experience)
 - [ ] **Drop-in React Widget:** A lightweight, embeddable `<script>` tag so teams can render the release notes directly inside their own SaaS dashboards.
+- [ ] **Lingo.dev Webhook Sync:** Automatically update local database records when translations are refined in the Lingo.dev dashboard.
 - [ ] **Webhook Broadcasting:** Automatically ping Slack, Discord, or Microsoft Teams channels the moment a translated release is published.
 - [ ] **Markdown & Asset Support:** Securely parse Markdown and handle inline image uploads for richer release notes.
 
